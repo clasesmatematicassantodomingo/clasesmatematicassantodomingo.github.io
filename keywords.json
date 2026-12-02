@@ -156,19 +156,6 @@
     ]
   },
   {
-    "keyword_principal": "clases particulares en Ecuador",
-    "slug": "clases-particulares-en-ecuador",
-    "titulo": "Cuánto cuesta y cómo encontrar las mejores clases particulares en Ecuador",
-    "long_tails": [
-      "clases particulares de matemáticas a domicilio Ecuador",
-      "clases privadas de matematicas Ecuador"
-    ],
-    "related_questions": [
-      "¿Cuánto cuesta una hora de clases particulares en Ecuador?",
-      "¿Qué ciudades tienen mayor oferta de profesores particulares?"
-    ]
-  },
-  {
     "keyword_principal": "clases particulares de matemáticas",
     "slug": "clases-particulares-de-matematicas",
     "titulo": "Clases particulares de matemáticas que sí funcionan: Adiós a las horas de aburrimiento con tutorías masivas",
@@ -225,6 +212,19 @@
     "related_questions": [
       "¿Cómo mejora las calificaciones un profesor particular?",
       "¿A qué señales prestar atención para saber si mi hijo necesita un tutor?"
+    ]
+  },
+  {
+    "keyword_principal": "clases particulares en Ecuador",
+    "slug": "clases-particulares-en-ecuador",
+    "titulo": "Cuánto cuesta y cómo encontrar las mejores clases particulares en Ecuador",
+    "long_tails": [
+      "clases particulares de matemáticas a domicilio Ecuador",
+      "clases privadas de matematicas Ecuador"
+    ],
+    "related_questions": [
+      "¿Cuánto cuesta una hora de clases particulares en Ecuador?",
+      "¿Qué ciudades tienen mayor oferta de profesores particulares?"
     ]
   }
 ]
