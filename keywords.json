@@ -173,22 +173,6 @@
     ]
   },
   {
-    "keyword_principal": "clases de matemáticas online",
-    "slug": "clases-de-matematicas-online",
-    "titulo": "Clases online de matemáticas sin excusas: Aprende desde casa con un especialista real (Sin videos aburridos de YouTube)",
-    "long_tails": [
-      "clases virtuales de matematicas",
-      "clases en linea matematicas",
-      "clases de matematicas online gratis",
-      "Realiza clases de matemáticas online"
-    ],
-    "related_questions": [
-      "¿Dónde puedo encontrar clases de matemáticas online?",
-      "¿Cómo funcionan las tutorías de matemáticas a distancia?",
-      "¿Qué herramientas se necesitan para tomar clases de matemáticas virtuales?"
-    ]
-  },
-  {
     "keyword_principal": "clases de matemáticas en Santo Domingo",
     "slug": "clases-de-matematicas-en-santo-domingo",
     "titulo": "Clases de Matemáticas en Santo Domingo: El Secreto que Nadie Te Dice para Dejar de Odiar los Números",
@@ -225,6 +209,22 @@
     "related_questions": [
       "¿Cuánto cuesta una hora de clases particulares en Ecuador?",
       "¿Qué ciudades tienen mayor oferta de profesores particulares?"
+    ]
+  },
+  {
+    "keyword_principal": "clases de matemáticas online",
+    "slug": "clases-de-matematicas-online",
+    "titulo": "Clases online de matemáticas sin excusas: Aprende desde casa con un especialista real (Sin videos aburridos de YouTube)",
+    "long_tails": [
+      "clases virtuales de matematicas",
+      "clases en linea matematicas",
+      "clases de matematicas online gratis",
+      "Realiza clases de matemáticas online"
+    ],
+    "related_questions": [
+      "¿Dónde puedo encontrar clases de matemáticas online?",
+      "¿Cómo funcionan las tutorías de matemáticas a distancia?",
+      "¿Qué herramientas se necesitan para tomar clases de matemáticas virtuales?"
     ]
   }
 ]
