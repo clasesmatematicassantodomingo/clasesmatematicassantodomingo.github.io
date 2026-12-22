@@ -1,17 +1,20 @@
 {
-  "keyword_pendiente": null,
-  "intentos_fallidos": 0,
+  "keyword_pendiente": "profesor particular de matemáticas",
+  "intentos_fallidos": 1,
   "ultimo_exito": "2026-12-19T13:55:06.088056",
-  "dias_desde_exito": 2,
-  "keyword_actual": "clases particulares en Ecuador",
-  "slug_actual": "clases-particulares-en-ecuador",
-  "titulo_actual": "Cuánto cuesta y cómo encontrar las mejores clases particulares en Ecuador",
+  "dias_desde_exito": 3,
+  "keyword_actual": "profesor particular de matemáticas",
+  "slug_actual": "profesor-particular-de-matematicas",
+  "titulo_actual": "Por qué el colegio de tu hijo está fracasando enseñando matemáticas (Y cómo lo arreglamos con un profesor particular)",
   "long_tails_actual": [
-    "clases particulares de matemáticas a domicilio Ecuador",
-    "clases privadas de matematicas Ecuador"
+    "profesor a domicilio matematicas",
+    "profesor particular matematicas",
+    "profesor particular mates",
+    "donde tomar clases de matematicas en santo domingo"
   ],
   "related_questions_actual": [
-    "¿Cuánto cuesta una hora de clases particulares en Ecuador?",
-    "¿Qué ciudades tienen mayor oferta de profesores particulares?"
+    "¿Cuáles son las ventajas de contratar un profesor particular de matemáticas?",
+    "¿Cómo elegir al mejor profesor particular para nivel escolar?",
+    "¿Qué tarifa cobra un profesor particular de matemáticas en Santo Domingo?"
   ]
 }
